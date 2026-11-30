@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexaDesk AI | Intelligent IT Support</title>
+  <meta name="description" content="NexaDesk AI is an intelligent IT service management platform for modern teams.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { navy: '#14213D', ink: '#17243C', mist: '#F4F7FB', brand: '#2563EB' },
+          boxShadow: { soft: '0 20px 60px rgba(20, 33, 61, .10)' },
+          fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'] }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-mist text-ink">
+  <header class="fixed inset-x-0 top-0 z-40 border-b border-slate-200/70 bg-white/90 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3 font-display text-lg font-bold tracking-tight">
+        <span class="grid h-9 w-9 place-items-center rounded-xl bg-brand text-white shadow-lg shadow-blue-500/25"><i data-lucide="sparkles" class="h-5 w-5"></i></span>
+        NexaDesk <span class="text-brand">AI</span>
+      </a>
+      <div class="gated-nav hidden items-center gap-8 text-sm font-medium text-slate-600 md:flex">
+        <a href="#features" class="transition hover:text-brand">Features</a>
+        <a href="#intelligence" class="transition hover:text-brand">AI & ML</a>
+        <a href="#workflow" class="transition hover:text-brand">How it works</a>
+        <a href="#workspace" class="transition hover:text-brand">Workspace</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <button data-open-auth class="hidden rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-100 sm:block">Sign in</button>
+        <button data-open-auth class="rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition hover:-translate-y-0.5 hover:bg-blue-700">Get started</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section relative overflow-hidden bg-navy pt-32 text-white">
+      <div id="hero-background" class="hero-background absolute inset-0"></div>
+      <div class="hero-overlay absolute inset-0"></div>
+      <div class="relative mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 lg:grid-cols-[1.05fr_.95fr] lg:px-8 lg:py-28">
+        <div>
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-300/20 bg-white/10 px-3 py-1.5 text-xs font-semibold text-blue-100"><span class="h-2 w-2 rounded-full bg-emerald-400"></span> Intelligent support operations, reimagined</div>
+          <h1 class="max-w-3xl font-display text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl">Intelligent IT support.<br><span class="text-blue-300">Powered by AI.</span></h1>
+          <p class="mt-6 max-w-xl text-lg leading-8 text-blue-100/75">NexaDesk turns every employee request into a faster, clearer resolution—combining intelligent triage, expert workflows, and a knowledge base your team can trust.</p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <button data-open-auth class="rounded-xl bg-white px-5 py-3.5 text-sm font-bold text-navy transition hover:bg-blue-50">Launch workspace <i data-lucide="arrow-up-right" class="ml-1 inline h-4 w-4"></i></button>
+            <a href="#features" class="rounded-xl border border-white/20 px-5 py-3.5 text-sm font-bold text-white transition hover:bg-white/10">Explore features</a>
+          </div>
+          <div class="mt-12 flex items-center gap-8 text-sm text-blue-100/60"><span><strong class="block text-2xl text-white">42%</strong>faster resolution</span><span><strong class="block text-2xl text-white">3.2k+</strong>requests managed</span><span><strong class="block text-2xl text-white">98.6%</strong>SLA health</span></div>
+        </div>
+        <div class="dashboard-preview rounded-2xl border border-white/15 bg-white/10 p-2 shadow-2xl shadow-black/30 backdrop-blur">
+          <div class="rounded-xl bg-white p-4 text-ink">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4"><div><p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Operations overview</p><p class="mt-1 font-display text-xl font-bold">Good morning, Aisha</p></div><div class="grid h-9 w-9 place-items-center rounded-full bg-blue-100 text-sm font-bold text-brand">AK</div></div>
+            <div class="grid grid-cols-3 gap-3 py-4"><div class="rounded-xl bg-blue-50 p-3"><p class="text-[11px] text-slate-500">Open tickets</p><p class="mt-1 text-2xl font-bold">24</p><span class="text-[11px] font-semibold text-emerald-600">↓ 12% this week</span></div><div class="rounded-xl bg-amber-50 p-3"><p class="text-[11px] text-slate-500">In progress</p><p class="mt-1 text-2xl font-bold">18</p><span class="text-[11px] font-semibold text-amber-600">8 need attention</span></div><div class="rounded-xl bg-emerald-50 p-3"><p class="text-[11px] text-slate-500">Resolved</p><p class="mt-1 text-2xl font-bold">142</p><span class="text-[11px] font-semibold text-emerald-600">↑ 18% this week</span></div></div>
+            <div class="flex items-center justify-between rounded-xl border border-slate-100 p-3"><div class="flex items-center gap-3"><span class="grid h-9 w-9 place-items-center rounded-lg bg-red-50 text-red-500"><i data-lucide="wifi-off" class="h-4 w-4"></i></span><div><p class="text-sm font-bold">VPN connection failing</p><p class="text-xs text-slate-400">INC-2048 · Network services</p></div></div><span class="rounded-full bg-red-50 px-2 py-1 text-[10px] font-bold text-red-600">High</span></div>
+            <div class="mt-3 flex items-center justify-between rounded-xl border border-slate-100 p-3"><div class="flex items-center gap-3"><span class="grid h-9 w-9 place-items-center rounded-lg bg-blue-50 text-brand"><i data-lucide="monitor" class="h-4 w-4"></i></span><div><p class="text-sm font-bold">New monitor request</p><p class="text-xs text-slate-400">REQ-2047 · Hardware</p></div></div><span class="rounded-full bg-blue-50 px-2 py-1 text-[10px] font-bold text-brand">Open</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="gated-module mx-auto max-w-7xl px-5 py-24 lg:px-8">
+      <div class="max-w-2xl"><p class="section-kicker">One intelligent service desk</p><h2 class="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">Everything your support team needs to move faster.</h2><p class="mt-5 text-lg leading-8 text-slate-500">From the first report to the final resolution, bring employees, engineers, and intelligence into one calm, connected workspace.</p></div>
+      <div class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <article class="feature-card"><span class="icon-box bg-blue-50 text-brand"><i data-lucide="inbox"></i></span><h3>Smart ticket management</h3><p>Capture every request with structured context, clear ownership, and effortless status tracking.</p><a href="#workspace">Explore tickets <i data-lucide="arrow-right"></i></a></article>
+        <article class="feature-card"><span class="icon-box bg-violet-50 text-violet-600"><i data-lucide="bot"></i></span><h3>AI troubleshooting assistant</h3><p>Give employees guided answers instantly while keeping an expert handoff one click away.</p><a href="#workspace">Try the assistant <i data-lucide="arrow-right"></i></a></article>
+        <article class="feature-card"><span class="icon-box bg-amber-50 text-amber-600"><i data-lucide="brain-circuit"></i></span><h3>ML priority prediction</h3><p>Use complaint signals to estimate category, urgency, impact, and resolution time before assignment.</p><a href="#workspace">See predictions <i data-lucide="arrow-right"></i></a></article>
+        <article class="feature-card"><span class="icon-box bg-emerald-50 text-emerald-600"><i data-lucide="timer"></i></span><h3>Resolution time estimation</h3><p>Set expectations early with transparent SLA health and estimated completion windows.</p><a href="#workspace">Monitor SLAs <i data-lucide="arrow-right"></i></a></article>
+        <article class="feature-card"><span class="icon-box bg-rose-50 text-rose-600"><i data-lucide="chart-no-axes-combined"></i></span><h3>Analytics that explain</h3><p>Turn service activity into decisions with workload, trends, and engineering performance insights.</p><a href="#workspace">View analytics <i data-lucide="arrow-right"></i></a></article>
+        <article class="feature-card"><span class="icon-box bg-cyan-50 text-cyan-600"><i data-lucide="library"></i></span><h3>Living knowledge base</h3><p>Make proven fixes discoverable and let every resolved issue improve the next one.</p><a href="#workspace">Browse knowledge <i data-lucide="arrow-right"></i></a></article>
+      </div>
+    </section>
+
+    <section id="intelligence" class="gated-module bg-white py-24">
+      <div class="mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-2 lg:items-center lg:px-8">
+        <div><p class="section-kicker">Intelligence with context</p><h2 class="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">AI that supports people, not replaces them.</h2><p class="mt-5 text-lg leading-8 text-slate-500">NexaDesk combines natural language understanding with operational data to surface the next best action—while keeping your engineers in control.</p>
+          <div class="mt-8 space-y-5"><div class="flex gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-blue-50 text-brand"><i data-lucide="languages"></i></span><div><h3 class="font-bold">Natural language triage</h3><p class="mt-1 text-sm leading-6 text-slate-500">TF-IDF and classification patterns understand the intent behind everyday employee language.</p></div></div><div class="flex gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-violet-50 text-violet-600"><i data-lucide="git-branch"></i></span><div><h3 class="font-bold">Explainable predictions</h3><p class="mt-1 text-sm leading-6 text-slate-500">Random Forest models and similar incidents provide confidence, not black-box decisions.</p></div></div><div class="flex gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-emerald-50 text-emerald-600"><i data-lucide="shield-check"></i></span><div><h3 class="font-bold">Human-first controls</h3><p class="mt-1 text-sm leading-6 text-slate-500">All predictions in this prototype are demonstrations until connected to your trained Flask models.</p></div></div></div>
+        </div>
+        <div class="rounded-3xl bg-slate-950 p-5 text-white shadow-soft"><div class="flex items-center justify-between border-b border-white/10 pb-4"><div><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Prediction center</p><p class="mt-1 font-display text-lg font-bold">Incident intelligence</p></div><span class="rounded-full bg-emerald-400/10 px-2.5 py-1 text-xs font-semibold text-emerald-300">Demo model</span></div><div class="mt-5 rounded-2xl bg-white/5 p-4"><p class="text-xs text-slate-400">Complaint input</p><p class="mt-2 text-sm leading-6 text-slate-200">“I cannot access the finance dashboard after changing my password.”</p></div><div class="mt-5 grid gap-3 sm:grid-cols-3"><div class="metric-card"><span>Category</span><strong>Access</strong><em>94% confidence</em></div><div class="metric-card"><span>Priority</span><strong class="text-amber-300">Medium</strong><em>Impact: team</em></div><div class="metric-card"><span>Est. time</span><strong>2.4 hrs</strong><em>Based on 38 similar</em></div></div><div class="mt-5 flex items-center gap-3 rounded-xl border border-blue-400/20 bg-blue-400/10 p-3 text-sm text-blue-100"><i data-lucide="lightbulb" class="h-4 w-4 text-amber-300"></i> Suggested action: verify SSO session and re-sync access group.</div></div>
+      </div>
+    </section>
+
+    <section id="workflow" class="gated-module mx-auto max-w-7xl px-5 py-24 lg:px-8"><div class="text-center"><p class="section-kicker">A clearer path to resolution</p><h2 class="mt-3 font-display text-4xl font-bold tracking-tight">Report. Analyze. Assign. Resolve.</h2></div><div class="relative mt-14 grid gap-8 md:grid-cols-4"><div class="absolute left-[12%] right-[12%] top-8 hidden h-px bg-blue-100 md:block"></div><div class="workflow-step"><span>01</span><i data-lucide="message-square-plus"></i><h3>Report</h3><p>Employees describe the issue in their own words.</p></div><div class="workflow-step"><span>02</span><i data-lucide="scan-search"></i><h3>Analyze</h3><p>AI enriches the request with category and priority signals.</p></div><div class="workflow-step"><span>03</span><i data-lucide="user-round-check"></i><h3>Assign</h3><p>Route work to the right team with SLA context.</p></div><div class="workflow-step"><span>04</span><i data-lucide="circle-check-big"></i><h3>Resolve</h3><p>Capture the fix and make it reusable knowledge.</p></div></div></section>
+
+    <section id="workspace" class="gated-module bg-slate-950 py-24 text-white"><div class="mx-auto max-w-7xl px-5 lg:px-8"><div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end"><div><p class="section-kicker text-blue-300">Interactive product tour</p><h2 class="mt-3 font-display text-4xl font-bold tracking-tight">Your service desk, at a glance.</h2><p class="mt-4 max-w-xl text-slate-400">Tickets, troubleshooting, and complaint predictions are powered by the local NexaDesk API.</p></div><button data-open-auth class="rounded-xl bg-brand px-5 py-3 text-sm font-bold transition hover:bg-blue-500">Open full workspace <i data-lucide="arrow-up-right" class="ml-1 inline h-4 w-4"></i></button></div>
+      <div class="mt-10 grid gap-5 lg:grid-cols-[220px_1fr]"><aside class="rounded-2xl border border-white/10 bg-white/5 p-3"><p class="px-3 py-3 text-xs font-bold uppercase tracking-widest text-slate-500">Workspace</p><button class="workspace-tab active" data-tab="overview"><i data-lucide="layout-dashboard"></i> Overview</button><button class="workspace-tab" data-tab="assistant"><i data-lucide="bot"></i> AI assistant</button><button class="workspace-tab" data-tab="predictions"><i data-lucide="brain-circuit"></i> Predictions</button><button class="workspace-tab" data-tab="knowledge"><i data-lucide="library"></i> Knowledge base</button><button class="workspace-tab" data-tab="notifications"><i data-lucide="bell"></i> Notifications <b>3</b></button></aside>
+        <div class="min-h-[410px] rounded-2xl border border-white/10 bg-white/[.06] p-5 sm:p-7">
+          <div id="tab-overview" class="tab-panel"><div class="flex items-center justify-between"><div><p class="text-sm text-slate-400">Tuesday, November 10, 2026</p><h3 class="mt-1 font-display text-2xl font-bold">Good morning, Aisha</h3></div><button id="new-ticket" class="rounded-lg bg-brand px-3 py-2 text-xs font-bold">+ New ticket</button></div><div class="mt-6 grid gap-3 sm:grid-cols-3"><div class="dark-stat"><span>Open tickets</span><strong>24</strong><em class="text-emerald-400">↓ 12% this week</em></div><div class="dark-stat"><span>Avg. response</span><strong>18m</strong><em class="text-blue-300">Within SLA</em></div><div class="dark-stat"><span>Resolved</span><strong>142</strong><em class="text-emerald-400">↑ 18% this week</em></div></div><div class="mt-6 grid gap-6 lg:grid-cols-[1fr_260px]"><div><div class="mb-3 flex items-center justify-between"><h4 class="font-bold">Recent activity</h4><button class="text-xs font-semibold text-blue-300">View all</button></div><div class="space-y-2"><div class="ticket-row"><span class="status-dot bg-red-400"></span><div><p>VPN connection failing</p><small>INC-2048 · Network services</small></div><b class="tag red">High</b></div><div class="ticket-row"><span class="status-dot bg-amber-400"></span><div><p>Cannot access payroll portal</p><small>INC-2042 · Access management</small></div><b class="tag amber">Medium</b></div><div class="ticket-row"><span class="status-dot bg-blue-400"></span><div><p>New monitor request</p><small>REQ-2047 · Hardware</small></div><b class="tag blue">Open</b></div></div></div><div><h4 class="mb-3 font-bold">Ticket health</h4><canvas id="ticketChart" height="180"></canvas></div></div></div>
+          <div id="tab-assistant" class="tab-panel hidden"><div class="flex items-center justify-between"><div><p class="text-sm text-slate-400">NexaDesk Copilot</p><h3 class="mt-1 font-display text-2xl font-bold">How can I help today?</h3></div><button id="clear-chat" class="text-xs font-semibold text-slate-400 hover:text-white">Clear conversation</button></div><div id="chat-messages" class="mt-6 max-h-52 space-y-3 overflow-auto"><div class="chat ai"><span>AI</span><p>Hi Aisha — tell me what is going wrong and I’ll help you troubleshoot it.</p></div><div class="chat user"><p>My VPN disconnects every few minutes.</p></div><div class="chat ai"><span>AI</span><p>I found 3 similar incidents. Please restart the VPN client, then check whether your Wi-Fi changes between networks. Would you like me to create a ticket?</p></div></div><div class="mt-5 flex gap-2"><input id="chat-input" class="min-w-0 flex-1 rounded-xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-white outline-none placeholder:text-slate-500 focus:border-blue-400" placeholder="Describe an issue..."><button id="send-chat" class="rounded-xl bg-brand px-4"><i data-lucide="send" class="h-4 w-4"></i></button></div></div>
+          <div id="tab-predictions" class="tab-panel hidden"><div class="flex items-center justify-between"><div><p class="text-sm text-slate-400">Demonstration model</p><h3 class="mt-1 font-display text-2xl font-bold">ML prediction center</h3></div><span class="rounded-full bg-amber-400/10 px-3 py-1 text-xs font-semibold text-amber-300">Not connected to a live model</span></div><textarea id="complaint" class="mt-6 h-24 w-full resize-none rounded-xl border border-white/10 bg-white/10 p-4 text-sm text-white outline-none placeholder:text-slate-500 focus:border-blue-400" placeholder="Describe the employee complaint..."></textarea><button id="predict" class="mt-3 rounded-xl bg-brand px-4 py-2.5 text-sm font-bold">Analyze complaint</button><div id="prediction-result" class="mt-5 hidden grid gap-3 sm:grid-cols-3"><div class="metric-card"><span>Predicted category</span><strong id="prediction-category">Access</strong><em>94% confidence</em></div><div class="metric-card"><span>Predicted priority</span><strong id="prediction-priority">Medium</strong><em>Impact: team</em></div><div class="metric-card"><span>Estimated resolution</span><strong>2.4 hrs</strong><em>38 similar incidents</em></div></div></div>
+          <div id="tab-knowledge" class="tab-panel hidden"><p class="text-sm text-slate-400">Self-service library</p><h3 class="mt-1 font-display text-2xl font-bold">Knowledge base</h3><div class="mt-5 flex items-center gap-2 rounded-xl border border-white/10 bg-white/10 px-4"><i data-lucide="search" class="h-4 w-4 text-slate-500"></i><input id="kb-search" class="w-full bg-transparent py-3 text-sm outline-none placeholder:text-slate-500" placeholder="Search fixes, guides, and policies"></div><div class="mt-4 grid gap-3 sm:grid-cols-2"><div class="knowledge-card"><i data-lucide="wifi" class="text-blue-300"></i><div><p>VPN connection troubleshooting</p><small>Network · 4 min read</small></div></div><div class="knowledge-card"><i data-lucide="key-round" class="text-violet-300"></i><div><p>Reset your SSO session</p><small>Access · 2 min read</small></div></div><div class="knowledge-card"><i data-lucide="laptop" class="text-emerald-300"></i><div><p>Request a new device</p><small>Hardware · 3 min read</small></div></div><div class="knowledge-card"><i data-lucide="shield-alert" class="text-amber-300"></i><div><p>Report a security concern</p><small>Security · 5 min read</small></div></div></div></div>
+          <div id="tab-notifications" class="tab-panel hidden"><p class="text-sm text-slate-400">Stay in the loop</p><h3 class="mt-1 font-display text-2xl font-bold">Notifications</h3><div class="mt-5 space-y-2"><div class="notification"><span class="h-2 w-2 rounded-full bg-blue-400"></span><div><p>Your ticket <b>INC-2048</b> was assigned to Marcus Chen.</p><small>12 minutes ago</small></div></div><div class="notification"><span class="h-2 w-2 rounded-full bg-emerald-400"></span><div><p>Ticket <b>REQ-2039</b> was resolved successfully.</p><small>2 hours ago</small></div></div><div class="notification"><span class="h-2 w-2 rounded-full bg-amber-400"></span><div><p>Planned maintenance begins tomorrow at 22:00.</p><small>Yesterday</small></div></div></div></div>
+        </div>
+      </div>
+    </div></section>
+    <section class="gated-module bg-blue-600 px-5 py-20 text-center text-white"><h2 class="font-display text-4xl font-bold">Make every support moment count.</h2><p class="mx-auto mt-4 max-w-xl text-blue-100">Start with a calmer service desk today. Bring your people, processes, and intelligence together.</p><button data-open-auth class="mt-8 rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-blue-700 shadow-xl">Build your workspace <i data-lucide="arrow-right" class="ml-1 inline h-4 w-4"></i></button></section>
+  </main>
+  <footer class="gated-module bg-navy px-5 py-8 text-blue-100/60"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 text-sm sm:flex-row sm:items-center lg:px-8"><div class="flex items-center gap-2 font-display font-bold text-white"><span class="grid h-7 w-7 place-items-center rounded-lg bg-brand"><i data-lucide="sparkles" class="h-4 w-4"></i></span>NexaDesk AI</div><p>© 2026 NexaDesk AI. Prototype data only.</p><div class="flex gap-4"><a href="#features" class="hover:text-white">Features</a><a href="#intelligence" class="hover:text-white">AI & ML</a><a href="#workspace" class="hover:text-white">Workspace</a></div></div></footer>
+
+  <div id="auth-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/70 p-5 backdrop-blur-sm">
+    <div class="relative w-full max-w-md rounded-2xl bg-white p-7 text-ink shadow-2xl">
+      <button data-close-auth class="absolute right-4 top-4 rounded-lg p-2 text-slate-400 hover:bg-slate-100"><i data-lucide="x"></i></button>
+      <span class="grid h-11 w-11 place-items-center rounded-xl bg-blue-50 text-brand"><i data-lucide="sparkles"></i></span>
+      <h2 class="mt-5 font-display text-2xl font-bold">Welcome to NexaDesk AI</h2>
+      <p class="mt-2 text-sm text-slate-500">Use the demo account flow to explore your workspace.</p>
+      <div class="auth-tabs mt-6"><button class="auth-tab active" data-auth-tab="login">Sign in</button><button class="auth-tab" data-auth-tab="register">Create account</button></div>
+      <form id="auth-form" class="mt-5 space-y-4">
+        <label class="block text-sm font-semibold">Work email<input required type="email" placeholder="you@company.com" class="form-input"></label>
+        <label id="name-field" class="hidden block text-sm font-semibold">Full name<input type="text" placeholder="Aisha Khan" class="form-input"></label>
+        <label id="department-field" class="hidden block text-sm font-semibold">Department<select class="form-input"><option>Engineering</option><option>Finance</option><option>People operations</option></select></label>
+        <label class="block text-sm font-semibold">Password<input required type="password" placeholder="••••••••" class="form-input"></label>
+        <label id="confirm-field" class="hidden block text-sm font-semibold">Confirm password<input type="password" placeholder="••••••••" class="form-input"></label>
+        <button id="auth-submit" class="w-full rounded-xl bg-brand py-3 font-bold text-white hover:bg-blue-700">Continue to workspace</button>
+      </form>
+      <p id="auth-note" class="mt-4 text-center text-xs text-slate-400">Demo mode — no account is created.</p>
+    </div>
+  </div>
+  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-[60] translate-y-4 rounded-xl bg-navy px-4 py-3 text-sm font-semibold text-white opacity-0 shadow-xl transition-all"></div>
+  <script src="module.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
